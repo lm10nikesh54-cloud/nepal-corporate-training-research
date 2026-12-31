@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# Generated Excel output
+nepal_corporate_training_research.xlsx
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
